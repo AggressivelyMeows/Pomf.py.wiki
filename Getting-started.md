@@ -1,13 +1,12 @@
-# Pomf.py
-Pomf.se uploader in Python3.5+
+# Pomf.py - Pomf.se uploader in Python3.5+
 
 This script makes it so you can upload to any pomf.se site, only requiring the url of the site.
+Made by **Cerulean**
 
 ## Getting started
 To get started with pomf.py first you must have Python 3.5 or higher as it makes use of asyncio. There is a non-async version you can download in the Github if you want to use it on anything below Python3.5. 
 
 ```py
-
 import pomf
 # select a host via get_host.
 host = pomf.get_host('mixtape')
@@ -19,10 +18,9 @@ ret = host.upload(open('hearts.png', 'rb'))
 
 # if you want to add a host:
 new_host = pomf.add_host('mixtape2', 'https://mixtape.moe')
-
 ```
 
-### Asyncio Support
+## Asyncio Support
 If you want to use pomf.py with asyncio, you can add a `_async` to the upload that will return a coroutine:
 ```py
 await host.upload_async(open('hearts.png', 'rb'))
